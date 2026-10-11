@@ -11,6 +11,10 @@
   ];
 
   dconf.settings = {
+    "org/gtk/settings/file-chooser" = {
+      show-hidden = true;
+    };
+
     "org/gnome/shell" = {
       enabled-extensions = [
         "no-titlebar-when-maximized@alec.ninja"
