@@ -1,6 +1,12 @@
 { config, pkgs, ... }:
 
 {
+  nixpkgs.config.allowUnfree = true;
+
+  home.packages = with pkgs; [
+    bitwarden-desktop
+  ];
+
   programs.brave = {
     enable = true;
 
