@@ -66,7 +66,10 @@
       fcitx5-gtk
     ];
     fcitx5.settings.globalOptions = {
-      "Hotkey/TriggerKeys"."0" = "Alt_L";
+      "Hotkey/TriggerKeys" = {
+        "0" = "Alt_L";
+        "1" = "Super+space";
+      };
     };
   };
 
