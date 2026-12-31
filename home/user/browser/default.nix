@@ -41,6 +41,13 @@ in
 
   programs.brave = {
     enable = true;
+    package = pkgs.brave.overrideAttrs (_: rec {
+      version = "1.101.68";
+      src = pkgs.fetchurl {
+        url = "https://github.com/brave/brave-browser/releases/download/v${version}/brave-browser_${version}_amd64.deb";
+        hash = "sha256:b42cd44a50005c4bae9779ce6376051336722da3de0672fb5260d9c472a0cb25";
+      };
+    });
 
     extensions = [
       { id = "dbepggeogbaibhgnhhndojpepiihcmeb"; } # Vimium
