@@ -52,18 +52,3 @@ local checkout.
 - After changing files under `home/user/`, run `hms` (`home-manager switch --flake .#yukihiro`).
 - After changing system-level NixOS configuration, run `nrs` (`sudo nixos-rebuild switch --flake .#nixos`).
 
-## todo
-
-- nix os
-    - separation of nixos configuration and dotfiles.
-    - for using mac os and nix os.
-- agents
-    - deny rules
-- fingerprint login
-- nvim
-    - diagnostics list
-    - git signs
-    - comments
-    - autopairs
-- ulauncher
-    - app focus if the app is opended
